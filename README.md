@@ -2,7 +2,7 @@
 
 
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&duration=2000&pause=800&color=6C9BD2&center=true&vCenter=true&width=400&lines=Hi%2C+I'm+Ridika+Naznin+👻;Happy+to+meet+you+🙋‍♀️;I'd+love+to+learn+new+things+from+you+😶‍🌫️;Not+Javascript+😑;I+hate+Javascript+🙂‍↔️+" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&duration=2000&pause=800&color=6C9BD2&center=true&vCenter=true&width=400&lines=Hi%2C+I'm+Ridika+˙𐃷˙;Forever+love+𝒯𝒽𝑒+𝟙𝟡𝟟𝟝+🎸+𝄞⋆⭒˚｡⋆˙⋆✮+" alt="Typing SVG" /></a>
 </div>
 
 <!-- <div align="center">
@@ -18,15 +18,15 @@
     <samp><b>𝓜𝓸𝓻𝓮 𝓘𝓷𝓯𝓸</b></samp>
   </summary>
   <br>
-<div align="center">
+<!-- <div align="center">
 
-  | ![](https://github.com/ridika-2004/ridika-2004/blob/main/robot_arm_simulator.gif) | ![](https://github.com/ridika-2004/ridika-2004/blob/main/smart_office_monitoring.gif) | 
-  | :-: | :-: |
+  | ![](https://github.com/ridika-2004/ridika-2004/blob/main/robot_arm_simulator.gif) | ![](https://github.com/ridika-2004/ridika-2004/blob/main/smart_office_monitoring.gif) | ![](https://github.com/ridika-2004/ridika-2004/blob/main/mcertikos.gif) | 
+  | :-: | :-: | :-: |
   
   | ![](https://github.com/ridika-2004/ridika-2004/blob/main/0point.gif) | ![](https://github.com/ridika-2004/ridika-2004/blob/main/careerpilot.gif) | ![](https://github.com/ridika-2004/ridika-2004/blob/main/skillbridge.gif) | 
   | :-: | :-: | :-: |
 
-</div>
+</div> -->
 
 <div align="center" style="display: inline_block">
   <br>
@@ -46,6 +46,9 @@
   </a>
   <a href="https://gist.github.com/ridika-2004">
     <img src="https://img.shields.io/badge/Github Gist-2e3440?style=for-the-badge&logo=github&logoColor=fff" alt="Gist" />
+  </a>
+  <a href="https://github.com/ridika-2004/ridika-2004/raw/refs/heads/main/RidikaNaznin.pdf">
+    <img src="https://img.shields.io/badge/↓%20Resume-2e3440?style=for-the-badge&logoColor=fff" alt="Download Resume" />
   </a>
   <a href="https://www.linkedin.com/in/ridikanaznin">
     <img src="https://img.shields.io/badge/LinkedIn-2e3440?style=for-the-badge&logo=linkedin&logoColor=fff" alt="LinkedIn" />
