@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&duration=2000&pause=800&color=6C9BD2&center=true&vCenter=true&width=400&lines=Hi%2C+I'm+Ridika+˙𐃷˙;I+love+𝒯𝒽𝑒+𝟙𝟡𝟟𝟝+🎸+𝄞⋆⭒˚｡⋆˙⋆✮+" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&duration=2000&pause=800&color=6C9BD2&center=true&vCenter=true&width=400&lines=Hi%2C+I'm+Ridika+˙𐃷˙;I+live+in+𝒯𝒽𝑒+𝟙𝟡𝟟𝟝+🎸+𝄞⋆⭒˚｡⋆˙⋆✮+" alt="Typing SVG" /></a>
 </div>
 
 <!-- <div align="center">
